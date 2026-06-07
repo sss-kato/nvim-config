@@ -1,5 +1,46 @@
 # Neovim 操作リファレンス
 
+## セットアップ
+
+### 必要なもの
+
+- macOS（Apple Silicon / Intel）
+- Homebrew
+
+### インストール
+
+```bash
+# 依存ツールをインストール
+brew install neovim git ripgrep fd node lazygit
+
+# 設定をクローン
+git clone https://github.com/sss-kato/nvim-config.git ~/.config/nvim
+
+# 起動（プラグイン・LSPが自動インストールされる）
+nvim
+```
+
+初回起動時にプラグインとLSPサーバーが自動インストールされるので1〜2分待つ。
+
+### セットアップ確認
+
+```
+:Lazy          → プラグインが全てインストールされているか確認
+:Mason         → LSPサーバーがインストールされているか確認
+:checkhealth   → 環境の診断
+```
+
+### 設定の更新
+
+```bash
+cd ~/.config/nvim
+git pull
+```
+
+Neovim を再起動すればプラグインの差分も自動反映される。
+
+---
+
 リーダーキー: `Space`
 
 ---
